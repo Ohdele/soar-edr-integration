@@ -100,7 +100,7 @@ Endpoint shown in baseline state with network access allowed before isolation.
 End-to-end SOAR workflow showing detection ingestion, alerting, user approval flow, and automated isolation logic.
 
 ### Evidence 3: Email Alert
-<img src="part4-screenshots/02_email_alerts.png">
+<img src="part4-screenshots/02_emai_alerts.png">
 
 Tines email notification containing full incident details from LimaCharlie detection.
 
